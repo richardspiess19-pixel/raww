@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.20)
+project(VirtualVR CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreaded")
+add_library(driver_virtualvr SHARED driver.cpp)
+target_include_directories(driver_virtualvr PRIVATE ${CMAKE_SOURCE_DIR}/../openvr/headers)
+target_link_libraries(driver_virtualvr ws2_32 gdiplus gdi32 user32 ole32)
