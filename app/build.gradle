@@ -1,8 +1,0 @@
-plugins { id 'com.android.application' version '8.5.2' }
-android {
-    namespace 'com.virtualvr'
-    compileSdk 34
-    defaultConfig { applicationId 'com.virtualvr'; minSdk 24; targetSdk 34; versionCode 1; versionName '0.1' }
-}
-android { androidResources { noCompress 'task' } }
-dependencies { implementation 'com.google.mediapipe:tasks-vision:0.10.14' }
